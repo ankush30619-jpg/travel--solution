@@ -1,0 +1,7 @@
+{
+  "name": "Travel Solutions - Premium Vacation Planner",
+  "description": "A luxury travel agency platform offering curated vacation packages, custom itineraries, and an AI-powered travel assistant to help discover your next dream destination.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
