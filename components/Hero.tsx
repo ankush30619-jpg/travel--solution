@@ -25,14 +25,15 @@ const Hero: React.FC = () => {
           <a href="#packages" className="w-full sm:w-auto bg-primary hover:bg-primary-dark text-white text-base md:text-lg font-bold px-8 md:px-10 py-4 md:py-5 rounded-xl transition-all shadow-2xl shadow-primary/40 transform hover:-translate-y-1 hover:scale-105 active:scale-95">
             View Packages
           </a>
-          <a href="#contact" className="w-full sm:w-auto bg-white/10 backdrop-blur-md hover:bg-white text-white hover:text-text-main border border-white/30 text-base md:text-lg font-bold px-8 md:px-10 py-4 md:py-5 rounded-xl transition-all transform hover:-translate-y-1">
+          <a href="#contact" className="w-full sm:w-auto bg-white/10 backdrop-blur-md hover:bg-primary text-white hover:text-white border border-white/30 text-base md:text-lg font-bold px-8 md:px-10 py-4 md:py-5 rounded-xl transition-all transform hover:-translate-y-1 hover:border-primary active:scale-95">
             Book a Call
           </a>
         </div>
       </div>
 
       <div className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce hidden md:block text-white/70">
-        <a href="#about" className="hover:text-primary transition-colors">
+        <a href="#about" className="hover:text-primary transition-colors flex flex-col items-center gap-1 group">
+          <span className="text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">Scroll</span>
           <span className="material-symbols-outlined text-4xl font-light">keyboard_arrow_down</span>
         </a>
       </div>

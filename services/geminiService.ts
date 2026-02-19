@@ -1,9 +1,27 @@
 
 import { GoogleGenAI, GenerateContentResponse } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
+// Standard browser safety check for process.env
+const getApiKey = () => {
+  try {
+    return typeof process !== 'undefined' ? process.env.API_KEY : '';
+  } catch (e) {
+    return '';
+  }
+};
 
 export const getTravelAssistantResponse = async (userMessage: string, history: { role: 'user' | 'model'; parts: { text: string }[] }[]) => {
+  const apiKey = getApiKey();
+  
+  if (!apiKey) {
+    return { 
+      text: "I'm sorry, I'm currently in 'offline' mode. Please make sure an API key is configured to chat with me!", 
+      links: [] 
+    };
+  }
+
+  const ai = new GoogleGenAI({ apiKey });
+
   try {
     const response = await ai.models.generateContent({
       model: "gemini-3-flash-preview",

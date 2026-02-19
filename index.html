@@ -38,6 +38,17 @@
         html {
             scroll-behavior: smooth;
         }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ff6a00;
+            border-radius: 10px;
+        }
     </style>
 <script type="importmap">
 {
@@ -52,5 +63,7 @@
 </head>
 <body class="bg-background-light text-text-main antialiased overflow-x-hidden">
     <div id="root"></div>
+    <!-- Entry point for the application -->
+    <script type="module" src="index.tsx"></script>
 </body>
 </html>
